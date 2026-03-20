@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://moginger.github.io/wow-signal/sitemap.xml
+Crawl-delay: 1
